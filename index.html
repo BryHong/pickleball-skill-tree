@@ -420,7 +420,7 @@ const STORE = "pickleball-skill-tree-v2";
 const S = {on: new Set(T.ladder[0]),
   open: new Set([...T.tree.map(b => b.id), ...ORDER.filter(n => /^when_/.test(n.id)).map(n => n.id),
     "shot_type", "soft_shots", "attack_shots", "lob_shots"].filter(id => NODES[id])),
-  sel: "shot_type", view: "list", filter: "all", q: ""};
+  sel: "shot_type", view: "map", filter: "all", q: ""};
 try {
   const saved = JSON.parse(localStorage.getItem(STORE) || "null");
   if (saved) {
